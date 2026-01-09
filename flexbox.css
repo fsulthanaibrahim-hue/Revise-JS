@@ -1,0 +1,43 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 20px;
+}
+
+.container3 {
+    background-color: rgb(127, 197, 255);
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn4 {
+    order: 1;
+}
+
+.btn3 {
+    order: 2;
+}
+
+.container4 {
+    display: flex;
+}
+
+.item4 {
+    /* flex-basis: 100px;
+    flex-grow: 0; */
+    flex-grow: 1;
+}
+
+.item5 {
+    flex-grow: 2;
+}
+
+.item6 {
+    flex-grow: 3;
+}
+
+.item7 {
+    flex-grow: 4;
+}
